@@ -12,7 +12,7 @@ e.g.
 print 2021
 print "Hello JvavScript++"
 ```
-Result:
+Output:
 ```
 2021
 Hello JvavScript++
