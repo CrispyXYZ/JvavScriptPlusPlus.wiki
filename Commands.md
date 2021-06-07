@@ -75,6 +75,17 @@ Set the value of macro `<Name>` to `<Value>`.
 
 *If `<Value>` is not specified, set it to last command's return.*
 
+```ruby
+let 1 + 1
+define A
+print A
+```
+
+Output:
+```
+2
+```
+
 #### list
 ```ruby
 list
