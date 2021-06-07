@@ -62,7 +62,7 @@ enable <Feature>
 ```
 Enable experimental feature `<Feature>`.
 
-*See also: [Experimental Feature](Experimental-Feature)*
+*See also: [Experimental Feature](Introduction#Experimental-Feature)*
 
 #### disable
 ```ruby
@@ -70,7 +70,7 @@ disable <Feature>
 ```
 Disable experimental feature `<Feature>`.
 
-*See also: [Experimental Feature](Experimental-Feature)*
+*See also: [Experimental Feature](Introduction#Experimental-Feature)*
 
 #### input
 ```ruby
