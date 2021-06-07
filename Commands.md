@@ -60,7 +60,7 @@ List all of the variables and macros.
 ```ruby
 enable <Feature>
 ```
-Enable experimental feature <Feature>.
+Enable experimental feature `<Feature>`.
 
 *See also: [Experimental Feature](Experimental-Feature)*
 
@@ -68,9 +68,14 @@ Enable experimental feature <Feature>.
 ```ruby
 disable <Feature>
 ```
-Disable experimental feature <Feature>.
+Disable experimental feature `<Feature>`.
 
 *See also: [Experimental Feature](Experimental-Feature)*
 
--- EOF --
+#### input
+```ruby
+input [<String>]
+```
+print `<String>` and get user input, then **Return** the user input
 
+*if '<String>` is not specified, Do not print.*
