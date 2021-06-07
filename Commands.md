@@ -6,14 +6,14 @@ Print `<String>` to stdout.
 
 *If `<String>` is not specified, print last command's return.*
 
-For Example 
+e.g.
+
+```ruby
 print 2021
-
 > 2021
-
 print "Hello JvavScript++"
-
 > Hello JvavScript++
+```
 
 #### exit
 ```ruby
