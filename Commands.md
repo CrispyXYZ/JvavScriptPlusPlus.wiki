@@ -57,14 +57,13 @@ Set the value of variable `<Name>` to `<Value>`.
 e.g.
 
 ```ruby
-let 1+1
+let 1 + 1
 set a
 print ${a}
 ```
 
 Output:
 ```
-2
 2
 ```
 
