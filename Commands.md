@@ -10,9 +10,12 @@ e.g.
 
 ```ruby
 print 2021
-> 2021
 print "Hello JvavScript++"
-> Hello JvavScript++
+```
+Result:
+```
+2021
+Hello JvavScript++
 ```
 
 #### exit
