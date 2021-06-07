@@ -23,3 +23,13 @@ define INTEGER int
 EVAL PI * D
 prINTEGER
 ```
+
+#### Label
+Use labels for `goto` command.
+
+To create labels, you should use `;label_name`. e.g.
+```ruby
+;loop
+print "Hello World!"
+goto loop
+```

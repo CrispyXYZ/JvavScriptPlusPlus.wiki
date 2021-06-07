@@ -76,6 +76,27 @@ Disable experimental feature `<Feature>`.
 ```ruby
 input [<String>]
 ```
-print `<String>` and get user input, then **Return** the user input
+print `<String>` and get user input, then **return** the user input
 
 *if '<String>` is not specified, Do not print.*
+
+#### eq
+```ruby
+eq <A> <B>
+```
+If `<A>` equals `<B>`, **return** true.
+Else **return** false.
+
+#### goto
+```ruby
+goto <Label>
+```
+Jump to `<Label>`.
+
+#### if
+```ruby
+if <Bool> <Label>
+```
+If `<Bool>` is true, jump to `<Label>`.
+Else if `<Bool>` is false, do nothing.
+Else throw exception.
