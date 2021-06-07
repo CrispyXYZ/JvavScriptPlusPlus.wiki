@@ -8,8 +8,11 @@ Print `<String>` to stdout.
 
 For Example 
 print 2021
+
 > 2021
+
 print "Hello JvavScript++"
+
 > Hello JvavScript++
 
 #### exit
