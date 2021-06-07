@@ -54,6 +54,20 @@ Set the value of variable `<Name>` to `<Value>`.
 
 *If `<Value>` is not specified, set it to last command's return.*
 
+e.g.
+
+```ruby
+let 1+1
+set a
+print ${a}
+```
+
+Output:
+```
+2
+2
+```
+
 #### define
 ```ruby
 define <Name> [<Value>]
