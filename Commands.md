@@ -78,7 +78,7 @@ input [<String>]
 ```
 print `<String>` and get user input, then **return** the user input
 
-*if '<String>` is not specified, Do not print.*
+*if `<String>` is not specified, Do not print.*
 
 #### eq
 ```ruby
