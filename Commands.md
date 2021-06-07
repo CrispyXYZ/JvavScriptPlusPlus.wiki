@@ -1,0 +1,76 @@
+#### print
+```ruby
+print [<String>]
+```
+Print `<String>` to stdout.
+
+*If `<String>` is not specified, print last command's return.*
+
+#### exit
+```ruby
+exit
+```
+Exit the program.
+
+#### version
+```ruby
+version
+```
+Print the version.
+
+#### help
+```ruby
+help [<Command>]
+```
+Print the usage of `<Command>`.
+
+*If `<Command>` is not specified, print all of the commands.*
+
+#### let
+```ruby
+let <Int1> (+|*|/) <Int2>
+```
+**Return** the calculation result of `<Int1>` (+|\*|/) `<Int2>`.
+
+*If you want `<Int1>` - `<Int2>`, please use `<Int1> + -<Int2>` instead.*
+
+#### set
+```ruby
+set <Name> [<Value>]
+```
+Set the value of variable `<Name>` to `<Value>`.
+
+*If `<Value>` is not specified, set it to last command's return.*
+
+#### define
+```ruby
+define <Name> [<Value>]
+```
+Set the value of macro `<Name>` to `<Value>`.
+
+*If `<Value>` is not specified, set it to last command's return.*
+
+#### list
+```ruby
+list
+```
+List all of the variables and macros.
+
+#### enable
+```ruby
+enable <Feature>
+```
+Enable experimental feature <Feature>.
+
+*See also: [Experimental Feature](Experimental Feature)*
+
+#### disable
+```ruby
+disable <Feature>
+```
+Disable experimental feature <Feature>.
+
+*See also: [Experimental Feature](Experimental Feature)*
+
+-- EOF --
+
