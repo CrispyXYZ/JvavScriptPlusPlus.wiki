@@ -105,7 +105,6 @@ false
 ```
 
 ### Goto and Labels
-Print 1,2,3,...
 ```ruby
 set a 1
 ;loop

@@ -1,5 +1,5 @@
 ### Introduction
-As README says, This is an enhanced version of JvavScript.
+As README says, This is an enhanced version of [JvavScript](https://github.com/CrispyXYZ/JvavScript).
 It is not only an interactive programming language, but also a script language.
 
 It uses [Brigadier](https://github.com/Mojang/brigadier) for parsing command.
@@ -21,6 +21,5 @@ To disable Experimental Feature, you should use [`disable`](Commands#disable) co
 #### Available Experimental Features
 | Name | Function |
 | ---- |   ----   |
-| sugar| Put `let` or `set` in expression commands. e.g. `1 + 1 => let 1 + 1`,`a = 2 => set a 2`
+| sugar| Put `let` or `set` in expression commands. e.g. `1 + 1 => let 1 + 1`,`a = 2 => set a 2|`
 | s2d  | Replace `set` with `define`|
-

@@ -8,4 +8,4 @@
    * [介绍](Introduction_zh)
    * [语法](Syntax_zh)
    * [命令](Commands_zh)
-   * [示例](Examples_zh)
+   * [示例](Examples)
