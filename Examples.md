@@ -83,14 +83,14 @@ Output:
 333
 ```
 
-### Equals
+### Compare
 ```ruby
 input "A="
 set a
 input "B="
 set b
 print "A==B?"
-eq a b
+cmp ${a} == ${b}
 print
 ```
 Input:
@@ -120,7 +120,7 @@ input "A:"
 set a
 input "B:"
 set b
-eq ${a} ${b}
+cmp ${a} == ${b}
 set c
 if ${c} suc
 print "A!=B"

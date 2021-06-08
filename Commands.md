@@ -116,13 +116,36 @@ print `<String>` and get user input, then **return** the user input
 
 *if `<String>` is not specified, Do not print.*
 
-#### eq
+#### cmp
+For String,
 ```ruby
-eq <A> <B>
+cmp <String1> == <String2>
 ```
-If `<A>` equals `<B>`, **return** true.
+If `<String1>` equals `<String2>`, **return** true.
 
 Else **return** false.
+
+For Number,
+```ruby
+cmp <Number1> (>|==|<) <Number2>
+```
+If `<Number1>` (is greater than|equals|is less than) `<Number2>`, **return** true.
+
+Else **return** false.
+
+#### random
+```ruby
+random
+```
+**Return** a random value between 0 and 1.
+
+#### floor
+```ruby
+floor [<Number>]
+```
+**return** a maximum integer less than `<Number>`.
+
+*If `<Number>' is not specified, it will use last conmand's return instead.*
 
 #### goto
 ```ruby
