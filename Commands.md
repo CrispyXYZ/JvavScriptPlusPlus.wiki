@@ -121,6 +121,7 @@ print `<String>` and get user input, then **return** the user input
 eq <A> <B>
 ```
 If `<A>` equals `<B>`, **return** true.
+
 Else **return** false.
 
 #### goto
@@ -134,5 +135,7 @@ Jump to `<Label>`.
 if <Bool> <Label>
 ```
 If `<Bool>` is true, jump to `<Label>`.
+
 Else if `<Bool>` is false, do nothing.
+
 Else throw exception.

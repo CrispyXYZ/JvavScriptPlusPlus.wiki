@@ -1,4 +1,5 @@
 #### Menu / 目录
+* [Home / 主页](Home)
 * English
    * [Introduction](Introduction)
    * [Syntax](Syntax)
