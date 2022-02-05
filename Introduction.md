@@ -7,7 +7,7 @@ It uses [Brigadier](https://github.com/Mojang/brigadier) for parsing command.
 
 ### Command-line Usage
 ```ruby
-java -jar org.jvavscript.plusplus-1.0.jar [<scriptFile>]
+java -jar JvavScriptPlusPlus-1.0.jar [<scriptFile>]
 ```
 
 ### Experimental Feature
@@ -22,5 +22,5 @@ To disable Experimental Feature, you should use [`disable`](Commands#disable) co
 #### Available Experimental Features
 | Name | Function |
 | ---- |   ----   |
-| sugar| Put `let` or `set` in expression commands. e.g. `1 + 1 => let 1 + 1`,`a = 2 => set a 2|`
+| sugar| Put `let`, `set` or `cmp` in expression commands. e.g. `1 + 1 => let 1 + 1`,`a = 2 => set a 2`|
 | s2d  | Replace `set` with `define`|

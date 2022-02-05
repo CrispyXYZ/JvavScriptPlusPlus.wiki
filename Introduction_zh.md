@@ -3,11 +3,11 @@
 
 这不仅是一个交互式编程语言，而且是一个脚本语言。
 
-它用[Brigadier](https://github.com/Mojang/brigadier)于解析命令。
+它使用[Brigadier](https://github.com/Mojang/brigadier)解析命令。
 
 ## 命令行用法
 ```ruby
-java -jar org.jvavscript.plusplus-1.0.jar [<jvp脚本文件>]
+java -jar JvavScriptPlusPlus-1.0.jar [<jvp脚本文件>]
 ```
 
 ## 实验功能
