@@ -1,16 +1,16 @@
-#### print
+#### println
 ```ruby
-print [<String>]
+println [<String>]
 ```
-Print `<String>` to stdout.
+Print `<String>` and `\n` to stdout.
 
-*If `<String>` is not specified, print last command's return.*
+*If `<String>` is not specified, println last command's return.*
 
 e.g.
 
 ```ruby
-print 2021
-print "Hello JvavScript++"
+println 2021
+println "Hello JvavScript++"
 ```
 Output:
 ```
@@ -34,9 +34,9 @@ Print the version.
 ```ruby
 help [<Command>]
 ```
-Print the usage of `<Command>`.
+Println the usage of `<Command>`.
 
-*If `<Command>` is not specified, print all of the commands.*
+*If `<Command>` is not specified, println all of the commands.*
 
 #### let
 ```ruby
@@ -59,7 +59,7 @@ e.g.
 ```ruby
 let 1 + 1
 set a
-print ${a}
+println ${a}
 ```
 
 Output:
@@ -78,7 +78,7 @@ Set the value of macro `<Name>` to `<Value>`.
 ```ruby
 let 1 + 1
 define A
-print A
+println A
 ```
 
 Output:
@@ -114,7 +114,7 @@ input [<String>]
 ```
 print `<String>` and get user input, then **return** the user input
 
-*if `<String>` is not specified, Do not print.*
+*if `<String>` is not specified, no print.*
 
 #### cmp
 For String,
@@ -162,3 +162,22 @@ If `<Bool>` is true, jump to `<Label>`.
 Else if `<Bool>` is false, do nothing.
 
 Else throw exception.
+
+#### charat
+```ruby
+charat <String> <index>
+```
+**Return** `<String>.charAt(<index>)`.
+
+#### indexof
+```ruby
+indexof <String> <anotherString>
+```
+**Return** `<String>.indexOf(<anotherString>)`.
+
+#### not
+```ruby
+not <bool>
+```
+**Return** `!<bool>`.
+

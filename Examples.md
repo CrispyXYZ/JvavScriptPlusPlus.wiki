@@ -1,7 +1,7 @@
 ### Print
 ```ruby
-print 123456
-print "Hello JvavScript++!"
+println 123456
+println "Hello JvavScript++!"
 ```
 Output:
 ```
@@ -12,11 +12,11 @@ Hello JvavScript++!
 ### Calculations
 ```ruby
 let 1 + 1
-print
+println
 let 12 * 12
-print
+println
 let 5 + -120
-print
+println
 ```
 Output:
 ```
@@ -30,9 +30,9 @@ Output:
 set a 123
 set b 321
 let ${a} + ${b}
-print
+println
 let ${a} + -${b}
-print
+println
 ```
 Output:
 ```
@@ -41,7 +41,7 @@ Output:
 ```
 
 ```ruby
-define "System.out.println" print
+define "System.out.println" println
 System.out.println Hello
 ```
 Output:
@@ -57,7 +57,7 @@ A = 2
 B = A
 A + B
 C =
-print C
+println C
 ```
 Output:
 ```
@@ -71,7 +71,7 @@ set a
 input "B="
 set b
 let ${a} + ${b}
-print
+println
 ```
 Input:
 ```
@@ -89,9 +89,9 @@ input "A="
 set a
 input "B="
 set b
-print "A==B?"
+println "A==B?"
 cmp ${a} == ${b}
-print
+println
 ```
 Input:
 ```
@@ -108,7 +108,7 @@ false
 ```ruby
 set a 1
 ;loop
-print ${a}
+println ${a}
 let ${a} + 1
 set a
 goto loop
@@ -123,8 +123,44 @@ set b
 cmp ${a} == ${b}
 set c
 if ${c} suc
-print "A!=B"
+println "A!=B"
 exit
 ;suc
-print "A==B"
+println "A==B"
 ```
+
+### Include
+test.jvp:
+```ruby
+goto main
+#include "getlength.jvp"
+
+;main
+getlength_arg1 = "Hello World"
+goto getlength
+;getlength_end
+println "String length: ${getlength_return}"
+
+```
+
+getlength.jvp:
+```ruby
+;getlength
+;; int getlength(String getlength_arg1)
+getlength_i = -1
+;getlength_for
+${getlength_i} + 1
+floor
+getlength_i =
+charat "${getlength_arg1}" ${getlength_i}
+getlength_ch =
+"$(getlength_ch)" == ""
+getlength_b =
+not ${getlength_b}
+getlength_b =
+if ${getlength_b} getlength_for
+getlength_return = ${getlength_i}
+goto getlength_end
+
+```
+
