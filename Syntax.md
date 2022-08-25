@@ -1,6 +1,9 @@
 #### Commands
 JvavScript++ is based on [Commands](Commands). You can and only can put one command on one line.
 
+#### Preprocess Commands
+*See also [Preprocess Commands](Preprocess_Commands).*
+
 #### Variable and Macros
 You can use `set` and `define` command to create variables and macros.
 

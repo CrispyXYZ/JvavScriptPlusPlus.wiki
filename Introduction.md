@@ -1,13 +1,13 @@
 ### Introduction
 As README says, This is an enhanced version of [JvavScript](https://github.com/CrispyXYZ/JvavScript).
 
-It is not only an interactive programming language, but also a script language.
+It is a script language.
 
 It uses [Brigadier](https://github.com/Mojang/brigadier) for parsing command.
 
 ### Command-line Usage
 ```ruby
-java -jar JvavScriptPlusPlus-1.0.jar [<scriptFile>]
+java -jar JvavScriptPlusPlus-1.0.jar <scriptFile>
 ```
 
 ### Experimental Feature
