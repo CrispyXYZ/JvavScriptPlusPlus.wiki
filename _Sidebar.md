@@ -3,4 +3,5 @@
 * [Introduction](Introduction)
 * [Syntax](Syntax)
 * [Commands](Commands)
+* [Preprocess Commands](Preprocess_Commands)
 * [Examples](Examples)
