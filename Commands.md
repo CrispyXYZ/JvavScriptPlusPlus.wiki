@@ -90,7 +90,7 @@ Output:
 ```ruby
 list
 ```
-List all of the variables and macros.
+List all of the variables, macros, labels, functionLabels and objects.
 
 #### enable
 ```ruby
@@ -180,4 +180,114 @@ indexof <String> <anotherString>
 not <bool>
 ```
 **Return** `!<bool>`.
+
+#### length
+```ruby
+length <String>
+```
+**Return** `<String>.length()`.
+
+#### return
+```ruby
+return <value>
+```
+**Return** `<value>`.
+
+#### function
+```ruby
+function <name> <parameters> <statements>
+```
+Create a command named `<name>`.
+
+formats:
+* `<parameters>` can be `(v0, v1)`, `()`, `( foo,bar  ,  baz )`, ... (spaces can be igored)
+* `<statements>` can be `[]`, `[println "Hello World"]`, `[random, r =, ${r} * 1000]`, `[,foo   ,    bar,,]`, ... (space can be ignored)
+
+Note:
+`<statements>` can be multi-line. One command each line, ignore `,`.
+
+e.g.
+```ruby
+function foo (bar, baz) [
+println "foo"
+println "foo1"
+]
+
+function fooo ()
+[
+println "fooo"
+println "fooo1"
+]
+
+foo "" ""
+fooo
+```
+
+Known bugs:
+* Can not use `,` in command such as `function hello()[println "Hello, World!"]`
+
+When `sugar` enable:
+* Spaces between the three arguments can be ignored like `function foo()[]`,
+* but can not be redundant. For example, `function foo      ()    []` is not allowed.
+
+#### construct
+```ruby
+construct <className> <args>
+```
+**Returns** `new <className>(<args>)`
+
+format:
+* `<className>` must be full such as `java.lang.String` , `java.io.PrintStream`, ...
+* `<args>` can be `""`, `"java.lang.String foo", "int 3, double 3.14"`, `java.io.InputStream ${in}`, ...
+* note arrays can be expressed as `[Ljava.lang.Object;`(Object[]), `[I`(int[]), `[[Z`(boolean[][]), ...
+* See also [Type Signatures](https://docs.oracle.com/en/java/javase/17/docs/specs/jni/types.html#type-signatures) but replace `/` with `.`
+
+e.g. (get uuid on linux)
+```ruby
+*fileName = "/proc/sys/kernel/random/uuid"
+construct java.io.FileInputStream "java.lang.String ${fileName}"
+*fis =
+construct java.io.InputStreamReader "java.io.InputStream ${fis}"
+*isr =
+construct java.io.BufferedReader "java.io.Reader ${isr}"
+*br =
+invoke java.io.BufferedReader ${br} readLine ""
+println
+```
+
+#### invoke
+```ruby
+invoke <className> <*object> <methodName> <args>
+```
+**Return** `(<className>)<*object>.<methodName>(<args>)`(is not static) or `<className>.<methodName>(<args>)`(is static)
+
+Use `0` instead of `null` on `<*object>` to invoke static method.
+
+e.g.
+```ruby
+invoke java.lang.Math 0 max "double 3.14, double 3.1415"
+println
+```
+
+```ruby
+*pStr = "foo|bar|baz"
+invoke java.lang.String ${pStr} split "java.lang.String \\|"
+*arr =
+invoke java.util.Arrays 0 toString "[Ljava.lang.Object; ${arr}"
+println
+```
+
+#### getfield
+```ruby
+getfield <className> <*object> <fieldName>
+```
+**Return** `(<className>)<*object>.<fieldName>`(is not static) or `<className>.<fieldName>`(is static).
+
+e.g.
+```ruby
+getfield java.lang.System 0 out
+*out =
+hello = "Hello World!"
+invoke java.io.PrintStream ${out} println "java.lang.String ${hello}"
+```
 

@@ -27,6 +27,16 @@ EVAL PI * D
 prINTEGER
 ```
 
+You can also add a `*` before variable name to declare a pointer value.
+
+e.g.
+```ruby
+*pStr = "    test  "
+invoke java.lang.String ${pStr} trim ""
+println
+println ${pStr}
+```
+
 #### Label
 Use labels for `goto` command.
 
