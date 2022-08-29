@@ -40,11 +40,9 @@ Println the usage of `<Command>`.
 
 #### let
 ```ruby
-let <Number1> (+|*|/) <Number2>
+let <Number1> (+|-|*|/) <Number2>
 ```
-**Return** the calculation result of `<Number1>` (+|\*|/) `<Number2>`.
-
-*If you want `<Number1> - <Number2>`, please use `<Number1> + -<Number2>` instead.*
+**Return** the calculation result of `<Number1>` (+|-|\*|/) `<Number2>`.
 
 #### set
 ```ruby
