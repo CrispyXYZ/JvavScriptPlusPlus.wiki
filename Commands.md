@@ -186,7 +186,7 @@ length <String>
 **Return** `<String>.length()`.
 
 #### return
-```ruby
+``ruby
 return <value>
 ```
 **Return** `<value>`.
@@ -202,6 +202,7 @@ formats:
 * `<statements>` can be `[]`, `[println "Hello World"]`, `[random, r =, ${r} * 1000]`, `[,foo   ,    bar,,]`, ... (space can be ignored)
 
 Note:
+use `\\,` to express `,` in String.
 `<statements>` can be multi-line. One command each line, ignore `,`.
 
 e.g.
@@ -221,9 +222,6 @@ foo "" ""
 fooo
 ```
 
-Known bugs:
-* Can not use `,` in command such as `function hello()[println "Hello, World!"]`
-
 When `sugar` enable:
 * Spaces between the three arguments can be ignored like `function foo()[]`,
 * but can not be redundant. For example, `function foo      ()    []` is not allowed.
@@ -237,6 +235,7 @@ construct <className> <args>
 format:
 * `<className>` must be full such as `java.lang.String` , `java.io.PrintStream`, ...
 * `<args>` can be `""`, `"java.lang.String foo", "int 3, double 3.14"`, `java.io.InputStream ${in}`, ...
+* use `\\,` and `\\ ` to express `,` and ` ` in String arg.
 * note arrays can be expressed as `[Ljava.lang.Object;`(Object[]), `[I`(int[]), `[[Z`(boolean[][]), ...
 * See also [Type Signatures](https://docs.oracle.com/en/java/javase/17/docs/specs/jni/types.html#type-signatures) but replace `/` with `.`
 
@@ -258,6 +257,8 @@ println
 invoke <className> <*object> <methodName> <args>
 ```
 **Return** `(<className>)<*object>.<methodName>(<args>)`(is not static) or `<className>.<methodName>(<args>)`(is static)
+
+use `\\,` and `\\ ` to express `,` and ` ` in String arg.
 
 Use `0` instead of `null` on `<*object>` to invoke static method.
 
@@ -285,7 +286,6 @@ e.g.
 ```ruby
 getfield java.lang.System 0 out
 *out =
-hello = "Hello World!"
-invoke java.io.PrintStream ${out} println "java.lang.String ${hello}"
+invoke java.io.PrintStream ${out} println "java.lang.String Hello\\,\\ World!"
 ```
 
