@@ -202,14 +202,15 @@ formats:
 * `<statements>` can be `[]`, `[println "Hello World"]`, `[random, r =, ${r} * 1000]`, `[,foo   ,    bar,,]`, ... (space can be ignored)
 
 Note:
+use `%paramName%` to refer to a parameter in statements.
 use `\\,` to express `,` in String.
 `<statements>` can be multi-line. One command each line, ignore `,`.
 
 e.g.
 ```ruby
 function foo (bar, baz) [
+println %bar%
 println "foo"
-println "foo1"
 ]
 
 function fooo ()
@@ -218,7 +219,7 @@ println "fooo"
 println "fooo1"
 ]
 
-foo "" ""
+foo "fo" ""
 fooo
 ```
 
